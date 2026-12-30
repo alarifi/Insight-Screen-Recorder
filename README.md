@@ -4,8 +4,8 @@
   <p><strong>Windows Screen & Audio Capture Utility with Pause/Resume & Recording Library</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-screen-recorder">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/Insight-Screen-Recorder/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -30,8 +30,8 @@ Captures desktop tutorials and screen recordings with system audio and microphon
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [InsightScreenRecorder_Setup_1.6.4_x64.exe](https://github.com/alarifi/Insight-Screen-Recorder/releases/download/v1.6.4/InsightScreenRecorder_Setup_1.6.4_x64.exe) | 102.03 MB (107,025,816 bytes) | `c1e112af3a92c84494339b658159cabd02e060d11c93653b455e9d5c6964a157` |
-| **Portable ZIP** | [InsightScreenRecorder_Win_x64.zip](https://github.com/alarifi/Insight-Screen-Recorder/releases/download/v1.6.4/InsightScreenRecorder_Win_x64.zip) | 139.49 MB (146,261,288 bytes) | `f898339b8a441f41aebf077b68399d425f45bcd2d45e2499632888b8d9fdd57a` |
+| **Setup Installer** | InsightScreenRecorder_Setup_1.6.4_x64.exe | 102.03 MB (107,025,816 bytes) | `c1e112af3a92c84494339b658159cabd02e060d11c93653b455e9d5c6964a157` |
+| **Portable ZIP** | InsightScreenRecorder_Win_x64.zip | 139.49 MB (146,261,288 bytes) | `f898339b8a441f41aebf077b68399d425f45bcd2d45e2499632888b8d9fdd57a` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -57,5 +57,9 @@ No, it is a Pre-release Validation Build.
 - **Privacy:** Recordings are saved locally to your disk.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-screen-recorder](https://software.insight-ye.com/software/insight-screen-recorder)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/Insight-Screen-Recorder/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
